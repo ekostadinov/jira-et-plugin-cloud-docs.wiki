@@ -1,4 +1,4 @@
-[[./images/assertstack_logo.png]]
+[[../images/assertstack_logo.png]]
 
 1. <a href="#what">What Is JIRA Exploratory plugin?</a>
 1. <a href="#purpose">What Is It For?</a>
