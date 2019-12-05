@@ -1,4 +1,4 @@
-[[../images/assertstack_logo.png]]
+![assertstack_logo](http://assertstack.com/wp-content/uploads/2019/05/cropped-assertstack_logo_b-1.png)
 
 1. <a href="#what">What Is JIRA Exploratory plugin?</a>
 1. <a href="#purpose">What Is It For?</a>
